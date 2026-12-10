@@ -2,7 +2,7 @@
 
 # Awesome Recursive Self-Improvement
 
-[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg)](#citation) [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717.svg?logo=github)](https://github.com/TianjinYellow/Awesome-Recursive-Self-Improvement) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/TianjinYellow/Awesome-Recursive-Self-Improvement/pulls) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![arXiv](https://img.shields.io/badge/arXiv-coming%20soon-b31b1b.svg)](#citation) [![Website](https://img.shields.io/badge/Website-Project%20Page-2f5d8f.svg)](https://tianjinyellow.github.io/rsi-survey/) [![GitHub](https://img.shields.io/badge/GitHub-Repo-181717.svg?logo=github)](https://github.com/TianjinYellow/Awesome-Recursive-Self-Improvement) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/TianjinYellow/Awesome-Recursive-Self-Improvement/pulls) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 <p align="center">
   Yudi Zhang<sup>1</sup>,
