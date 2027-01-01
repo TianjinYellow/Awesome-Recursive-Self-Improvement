@@ -204,6 +204,9 @@ This repository accompanies our survey **Recursive Self-Improvement: A Reinforce
 - **[arXiv'26.08] Recuris** — *Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses*  
   [![arXiv](https://img.shields.io/badge/arXiv-2608.24876-b31b1b.svg)](https://arxiv.org/abs/2608.24876)
 
+- **[arXiv'26.11] MixUA** — *Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction*  
+  [![arXiv](https://img.shields.io/badge/arXiv-2611.10439-b31b1b.svg)](https://arxiv.org/abs/2611.10439)
+
 - **[arXiv'26.11] FGSE** — *When Should Agents Remember? Falsification-Gated Self-Evolution for LLM Agents*  
   [![arXiv](https://img.shields.io/badge/arXiv-2611.14326-b31b1b.svg)](https://arxiv.org/abs/2611.14326)
 
